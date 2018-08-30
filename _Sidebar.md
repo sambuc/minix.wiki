@@ -1,2 +1,2 @@
- * [main topic A](topic 1)
- * main topic b
+ * [main topic A](Topic1)
+ * [main topic B](topic2)
